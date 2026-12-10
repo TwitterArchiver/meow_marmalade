@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1353996204422492160",
+    "conversation_id": "2122259217331703872",
+    "created_at": "2026-11-16T13:27:57.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T14:27:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122320772979097639"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1038388973670789120",
+          "start": 0,
+          "username": "MinamiyaNagiya"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122320772979097639",
+    "in_reply_to_user_id": "1038388973670789120",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122293753356616070",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MinamiyaNagiya 😭😭😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1353996204422492160",
+        "conversation_id": "2122259217331703872",
+        "created_at": "2026-11-16T13:27:57.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T14:27:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122320772979097639"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1038388973670789120",
+              "start": 0,
+              "username": "MinamiyaNagiya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122320772979097639",
+        "in_reply_to_user_id": "1038388973670789120",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122293753356616070",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MinamiyaNagiya 😭😭😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1038388973670789120",
+        "conversation_id": "2122259217331703872",
+        "created_at": "2026-11-16T11:40:35.000Z",
+        "display_text_range": [
+          16,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T12:40:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122293753356616070"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1353996204422492160",
+              "start": 0,
+              "username": "meow_marmalade"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122293753356616070",
+        "in_reply_to_user_id": "1353996204422492160",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 101,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122259217331703872",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@meow_marmalade 为什么要说这种话，我讨厌你……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-01-26T09:20:41.000Z",
+        "description": "谢谢你带我出来玩，给我买我喜欢的东西，给我擦眼泪，把我喂的饱饱的，情绪好好的。外面的世界好漂亮，一直陪在我身边，跟你在一起我超幸福的。你是世界上最好的人。",
+        "id": "1353996204422492160",
+        "is_identity_verified": false,
+        "location": "精神病院",
+        "most_recent_tweet_id": "2122320772979097639",
+        "name": "Mikan",
+        "pinned_tweet_id": "2051116109919842311",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1353996204422492160/1789574150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1902571162288451587/JHcsBssS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 48086,
+          "following_count": 137,
+          "like_count": 31432,
+          "listed_count": 201,
+          "media_count": 242,
+          "tweet_count": 5778
+        },
+        "url": "",
+        "username": "meow_marmalade",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-09-08T11:29:58.000Z",
+        "description": "夏目安安、达妮娅、莉莉激推丨不线下不互推不接诈骗推广讨厌AI图❌丨互关的宝宝可以来私信找我扩列丨梦想和所有遇到的美少女互fo丨🚪25送两个图包2选1丨最爱的妹妹@cici20120712，小号@Nagiya_Nya",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 93,
+                "start": 80,
+                "username": "cici20120712"
+              },
+              {
+                "end": 107,
+                "start": 96,
+                "username": "Nagiya_Nya"
+              }
+            ]
+          }
+        },
+        "id": "1038388973670789120",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2122293753356616070",
+        "name": "凪夜Nagiya",
+        "pinned_tweet_id": "1847737690156065079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1038388973670789120/1759998781",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080584019847372800/PN9mSDwg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40721,
+          "following_count": 3513,
+          "like_count": 51555,
+          "listed_count": 133,
+          "media_count": 764,
+          "tweet_count": 19987
+        },
+        "url": "",
+        "username": "MinamiyaNagiya",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

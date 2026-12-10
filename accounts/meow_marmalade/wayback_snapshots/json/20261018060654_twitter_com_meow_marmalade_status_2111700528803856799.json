@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1353996204422492160",
+    "conversation_id": "2111003292801310866",
+    "created_at": "2026-10-18T06:06:54.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T07:06:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111700528803856799"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1284002457186516993",
+          "start": 0,
+          "username": "hamiyamiko"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111700528803856799",
+    "in_reply_to_user_id": "1284002457186516993",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111003292801310866",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hamiyamiko 好模型…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4032,
+        "media_key": "3_2111003264812756992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUvKSObasAAa1g6.jpg",
+        "width": 3024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1353996204422492160",
+        "conversation_id": "2111003292801310866",
+        "created_at": "2026-10-18T06:06:54.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T07:06:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111700528803856799"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1284002457186516993",
+              "start": 0,
+              "username": "hamiyamiko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111700528803856799",
+        "in_reply_to_user_id": "1284002457186516993",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111003292801310866",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hamiyamiko 好模型…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111003264812756992"
+          ]
+        },
+        "author_id": "1284002457186516993",
+        "conversation_id": "2111003292801310866",
+        "created_at": "2026-10-16T07:56:20.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T08:56:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111003292801310866"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yIiGQBTAQM",
+              "end": 32,
+              "expanded_url": "https://x.com/hamiyamiko/status/2111003292801310866/photo/1",
+              "media_key": "3_2111003264812756992",
+              "start": 9,
+              "url": "https://t.co/yIiGQBTAQM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111003292801310866",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111003264812756992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 236,
+          "impression_count": 34234,
+          "like_count": 2701,
+          "quote_count": 3,
+          "reply_count": 109,
+          "retweet_count": 44
+        },
+        "reply_settings": "everyone",
+        "text": "用户说要把我配了 https://t.co/yIiGQBTAQM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-01-26T09:20:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Kōbe-shi, Hyōgo, Japan",
+              "geo": {
+                "coordinates": [
+                  135.183,
+                  34.6913
+                ],
+                "type": "Point"
+              },
+              "locality": "Kōbe-shi",
+              "region": "Hyōgo"
+            }
+          ]
+        },
+        "description": "谢谢你带我出来玩，给我买我喜欢的东西，给我擦眼泪，把我喂的饱饱的，情绪好好的。外面的世界好漂亮，一直陪在我身边，跟你在一起我超幸福的。你是世界上最好的人。",
+        "id": "1353996204422492160",
+        "is_identity_verified": false,
+        "location": "精神病院",
+        "most_recent_tweet_id": "2111700528803856799",
+        "name": "Mikan",
+        "pinned_tweet_id": "2051116109919842311",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1353996204422492160/1789574150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1902571162288451587/JHcsBssS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44854,
+          "following_count": 117,
+          "like_count": 30334,
+          "listed_count": 181,
+          "media_count": 241,
+          "tweet_count": 5612
+        },
+        "url": "",
+        "username": "meow_marmalade",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-07-17T05:50:19.000Z",
+        "description": "ꕤふつうの絵描き　コスプレは趣味\n中文/日本語 OK \nご連絡✉️hamiyamiko@foxmail.com\nfanbox：https://t.co/EAr981u5b8\nご依頼→VGen：https://t.co/cVptnFa5Zw",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "hamiya.fanbox.cc",
+                "end": 86,
+                "expanded_url": "https://hamiya.fanbox.cc/",
+                "start": 63,
+                "url": "https://t.co/EAr981u5b8"
+              },
+              {
+                "display_url": "vgen.co/LumikNivvy",
+                "end": 119,
+                "expanded_url": "https://vgen.co/LumikNivvy",
+                "start": 96,
+                "url": "https://t.co/cVptnFa5Zw"
+              }
+            ]
+          }
+        },
+        "id": "1284002457186516993",
+        "is_identity_verified": false,
+        "location": "禁止AI、无授权转载、商用",
+        "most_recent_tweet_id": "2111333147376054683",
+        "name": "羽宮みこ🌙",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1284002457186516993/1791857554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109663403191209984/OwnO0vFs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28961,
+          "following_count": 302,
+          "like_count": 2264,
+          "listed_count": 143,
+          "media_count": 1121,
+          "tweet_count": 2493
+        },
+        "url": "",
+        "username": "hamiyamiko",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

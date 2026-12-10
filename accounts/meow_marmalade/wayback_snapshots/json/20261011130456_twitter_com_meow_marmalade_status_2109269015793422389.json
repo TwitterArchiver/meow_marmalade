@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1353996204422492160",
+    "conversation_id": "2109239613772755364",
+    "created_at": "2026-10-11T13:04:56.000Z",
+    "display_text_range": [
+      15,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T14:04:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109269015793422389"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1904521959070892032",
+          "start": 0,
+          "username": "ShounishiNano"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109269015793422389",
+    "in_reply_to_user_id": "1904521959070892032",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109239613772755364",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ShounishiNano 我来帮帮你呢😋😋😋"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 4800,
+        "height": 1280,
+        "media_key": "13_2109239581631725568",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109239581631725568/img/t9CZvbpKHMoMa3OD.jpg",
+        "public_metrics": {
+          "view_count": 1522
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109239581631725568/vid/avc1/320x568/Mt9fdhrrlIEX1ZJE.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109239581631725568/vid/avc1/480x852/F3MvhVOpYaRZC2fn.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109239581631725568/vid/avc1/720x1280/m_uiCSJ2goIDwXQm.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109239581631725568/pl/UcvdFURftDMu9nBr.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 4866,
+        "height": 960,
+        "media_key": "13_2109239581346586626",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109239581346586626/img/kiJGdaaVHGXouYud.jpg",
+        "public_metrics": {
+          "view_count": 241
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109239581346586626/vid/avc1/320x426/4ApGcfQSdXT4xg-l.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109239581346586626/vid/avc1/480x640/GT6xRW0SWQCjpLgp.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109239581346586626/vid/avc1/720x960/zPkECfVTYYeu9vug.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109239581346586626/pl/kKgg-Q9aA4p1dcSC.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1353996204422492160",
+        "conversation_id": "2109239613772755364",
+        "created_at": "2026-10-11T13:04:56.000Z",
+        "display_text_range": [
+          15,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T14:04:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109269015793422389"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1904521959070892032",
+              "start": 0,
+              "username": "ShounishiNano"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109269015793422389",
+        "in_reply_to_user_id": "1904521959070892032",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109239613772755364",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ShounishiNano 我来帮帮你呢😋😋😋"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109239581631725568",
+            "13_2109239581346586626"
+          ]
+        },
+        "author_id": "1904521959070892032",
+        "conversation_id": "2109239613772755364",
+        "created_at": "2026-10-11T11:08:06.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T12:08:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109239613772755364"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kgF8B36JoE",
+              "end": 42,
+              "expanded_url": "https://x.com/ShounishiNano/status/2109239613772755364/video/1",
+              "media_key": "13_2109239581631725568",
+              "start": 19,
+              "url": "https://t.co/kgF8B36JoE"
+            },
+            {
+              "display_url": "pic.x.com/kgF8B36JoE",
+              "end": 42,
+              "expanded_url": "https://x.com/ShounishiNano/status/2109239613772755364/video/1",
+              "media_key": "13_2109239581346586626",
+              "start": 19,
+              "url": "https://t.co/kgF8B36JoE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109239613772755364",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2109239581631725568"
+          },
+          {
+            "media_key": "13_2109239581346586626"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 2919,
+          "like_count": 102,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "孩子们，不要在家尝试，我真出不来了… https://t.co/kgF8B36JoE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-01-26T09:20:41.000Z",
+        "description": "谢谢你带我出来玩，给我买我喜欢的东西，给我擦眼泪，把我喂的饱饱的，情绪好好的。外面的世界好漂亮，一直陪在我身边，跟你在一起我超幸福的。你是世界上最好的人。",
+        "id": "1353996204422492160",
+        "is_identity_verified": false,
+        "location": "精神病院",
+        "most_recent_tweet_id": "2109269015793422389",
+        "name": "Mikan",
+        "pinned_tweet_id": "2051116109919842311",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1353996204422492160/1789574150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1902571162288451587/JHcsBssS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43860,
+          "following_count": 114,
+          "like_count": 29944,
+          "listed_count": 180,
+          "media_count": 229,
+          "tweet_count": 5538
+        },
+        "url": "",
+        "username": "meow_marmalade",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T13:13:25.000Z",
+        "description": "Cosplayer ｜ Kazusa💜\nEN｜CN｜JP",
+        "id": "1904521959070892032",
+        "is_identity_verified": false,
+        "location": "Miaoli County, Taiwan",
+        "most_recent_tweet_id": "2109246312491483239",
+        "name": "柠栖 🐾",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904521959070892032/1786075569",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056439320966557696/fEo8zE9q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22128,
+          "following_count": 1314,
+          "like_count": 10509,
+          "listed_count": 74,
+          "media_count": 68,
+          "tweet_count": 1815
+        },
+        "url": "",
+        "username": "ShounishiNano",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

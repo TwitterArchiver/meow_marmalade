@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1353996204422492160",
+    "conversation_id": "2123771868624867767",
+    "created_at": "2026-11-20T13:51:41.000Z",
+    "display_text_range": [
+      12,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T14:51:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123776295280710023"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "393199563",
+          "start": 0,
+          "username": "sworddevil"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123776295280710023",
+    "in_reply_to_user_id": "393199563",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123774553667285008",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sworddevil 你也红的我也红的 大家一起红着吧..."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1353996204422492160",
+        "conversation_id": "2123771868624867767",
+        "created_at": "2026-11-20T13:51:41.000Z",
+        "display_text_range": [
+          12,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T14:51:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123776295280710023"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "393199563",
+              "start": 0,
+              "username": "sworddevil"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123776295280710023",
+        "in_reply_to_user_id": "393199563",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123774553667285008",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sworddevil 你也红的我也红的 大家一起红着吧..."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "393199563",
+        "conversation_id": "2123771868624867767",
+        "created_at": "2026-11-20T13:44:46.000Z",
+        "display_text_range": [
+          16,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T14:44:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123774553667285008"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1353996204422492160",
+              "start": 0,
+              "username": "meow_marmalade"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123774553667285008",
+        "in_reply_to_user_id": "1353996204422492160",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123771868624867767",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@meow_marmalade 蛙趣老师中招了，但是我好久没收到老师的回复啊 不要！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-01-26T09:20:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Kōbe-shi, Hyōgo, Japan",
+              "geo": {
+                "coordinates": [
+                  135.183,
+                  34.6913
+                ],
+                "type": "Point"
+              },
+              "locality": "Kōbe-shi",
+              "region": "Hyōgo"
+            }
+          ]
+        },
+        "description": "谢谢你带我出来玩，给我买我喜欢的东西，给我擦眼泪，把我喂的饱饱的，情绪好好的。外面的世界好漂亮，一直陪在我身边，跟你在一起我超幸福的。你是世界上最好的人。",
+        "id": "1353996204422492160",
+        "is_identity_verified": false,
+        "location": "精神病院",
+        "most_recent_tweet_id": "2123776295280710023",
+        "name": "Mikan",
+        "pinned_tweet_id": "2051116109919842311",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1353996204422492160/1789574150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1902571162288451587/JHcsBssS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 48517,
+          "following_count": 137,
+          "like_count": 31636,
+          "listed_count": 201,
+          "media_count": 247,
+          "tweet_count": 5808
+        },
+        "url": "",
+        "username": "meow_marmalade",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-10-18T05:15:53.000Z",
+        "description": "对可爱的东西没抵抗力。",
+        "id": "393199563",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2123774553667285008",
+        "name": "铭-",
+        "pinned_tweet_id": "2115018470333309254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/393199563/1786203230",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105603956680585217/qnPb7oJY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65,
+          "following_count": 1360,
+          "like_count": 9299,
+          "listed_count": 1,
+          "media_count": 346,
+          "tweet_count": 2535
+        },
+        "url": "",
+        "username": "sworddevil",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

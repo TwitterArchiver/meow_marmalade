@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1353996204422492160",
+    "conversation_id": "2114319819432718759",
+    "created_at": "2026-10-25T11:56:03.000Z",
+    "display_text_range": [
+      12,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T12:56:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114325109737677287"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "393199563",
+          "start": 0,
+          "username": "sworddevil"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114325109737677287",
+    "in_reply_to_user_id": "393199563",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114321854852972764",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sworddevil 哎呦喔还真是，，"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1353996204422492160",
+        "conversation_id": "2114319819432718759",
+        "created_at": "2026-10-25T11:56:03.000Z",
+        "display_text_range": [
+          12,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T12:56:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114325109737677287"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "393199563",
+              "start": 0,
+              "username": "sworddevil"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114325109737677287",
+        "in_reply_to_user_id": "393199563",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114321854852972764",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sworddevil 哎呦喔还真是，，"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "393199563",
+        "conversation_id": "2114319819432718759",
+        "created_at": "2026-10-25T11:43:07.000Z",
+        "display_text_range": [
+          16,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T12:43:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114321854852972764"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1353996204422492160",
+              "start": 0,
+              "username": "meow_marmalade"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114321854852972764",
+        "in_reply_to_user_id": "1353996204422492160",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114319819432718759",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@meow_marmalade 米柑的招牌姿势了已经！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-01-26T09:20:41.000Z",
+        "description": "谢谢你带我出来玩，给我买我喜欢的东西，给我擦眼泪，把我喂的饱饱的，情绪好好的。外面的世界好漂亮，一直陪在我身边，跟你在一起我超幸福的。你是世界上最好的人。",
+        "id": "1353996204422492160",
+        "is_identity_verified": false,
+        "location": "精神病院",
+        "most_recent_tweet_id": "2114325109737677287",
+        "name": "Mikan",
+        "pinned_tweet_id": "2051116109919842311",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1353996204422492160/1789574150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1902571162288451587/JHcsBssS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 45797,
+          "following_count": 135,
+          "like_count": 30692,
+          "listed_count": 189,
+          "media_count": 254,
+          "tweet_count": 5680
+        },
+        "url": "",
+        "username": "meow_marmalade",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-10-18T05:15:53.000Z",
+        "description": "对可爱的东西没抵抗力。",
+        "id": "393199563",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2114321854852972764",
+        "name": "铭-",
+        "pinned_tweet_id": "2104886504892080300",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/393199563/1786203230",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105603956680585217/qnPb7oJY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 57,
+          "following_count": 1336,
+          "like_count": 9156,
+          "listed_count": 1,
+          "media_count": 349,
+          "tweet_count": 2401
+        },
+        "url": "",
+        "username": "sworddevil",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

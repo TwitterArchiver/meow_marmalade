@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1353996204422492160",
+    "conversation_id": "2119335280675320136",
+    "created_at": "2026-11-08T09:29:28.000Z",
+    "display_text_range": [
+      11,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T10:29:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119361650855956812"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1633809558513778694",
+          "start": 0,
+          "username": "xuxuna333"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119361650855956812",
+    "in_reply_to_user_id": "1633809558513778694",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119335280675320136",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xuxuna333 玛雅大街///w///"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 729,
+        "media_key": "3_2119335271804424192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWlkM3Pb0AAuTLX.jpg",
+        "width": 1114
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1353996204422492160",
+        "conversation_id": "2119335280675320136",
+        "created_at": "2026-11-08T09:29:28.000Z",
+        "display_text_range": [
+          11,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T10:29:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119361650855956812"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1633809558513778694",
+              "start": 0,
+              "username": "xuxuna333"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119361650855956812",
+        "in_reply_to_user_id": "1633809558513778694",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119335280675320136",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xuxuna333 玛雅大街///w///"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119335271804424192"
+          ]
+        },
+        "author_id": "1633809558513778694",
+        "conversation_id": "2119335280675320136",
+        "created_at": "2026-11-08T07:44:40.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T08:44:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119335280675320136"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9AGKUzyXhx",
+              "end": 28,
+              "expanded_url": "https://x.com/xuxuna333/status/2119335280675320136/photo/1",
+              "media_key": "3_2119335271804424192",
+              "start": 5,
+              "url": "https://t.co/9AGKUzyXhx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119335280675320136",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2119335271804424192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 885,
+          "like_count": 56,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "借位借位 https://t.co/9AGKUzyXhx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-01-26T09:20:41.000Z",
+        "description": "谢谢你带我出来玩，给我买我喜欢的东西，给我擦眼泪，把我喂的饱饱的，情绪好好的。外面的世界好漂亮，一直陪在我身边，跟你在一起我超幸福的。你是世界上最好的人。",
+        "id": "1353996204422492160",
+        "is_identity_verified": false,
+        "location": "精神病院",
+        "most_recent_tweet_id": "2119361650855956812",
+        "name": "Mikan",
+        "pinned_tweet_id": "2051116109919842311",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1353996204422492160/1789574150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1902571162288451587/JHcsBssS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46730,
+          "following_count": 137,
+          "like_count": 31156,
+          "listed_count": 194,
+          "media_count": 228,
+          "tweet_count": 5729
+        },
+        "url": "",
+        "username": "meow_marmalade",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-09T12:38:59.000Z",
+        "description": "性别♂ 坐标浙江 电子宠物 多人设 喜欢看番打游戏 过🚪88 接lol陪玩 线下 推特唯一小号搞抽象擦边@mianovo3 抖音灌注四小丸子！私信评论都会看 欢迎同好宝宝贴贴w互fo扩列 vpn：https://t.co/Ibr4azV9zS",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 52,
+                "username": "mianovo3"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "so.sulink.life/#/register?cod…",
+                "end": 121,
+                "expanded_url": "https://so.sulink.life/#/register?code=BM2JFIBI",
+                "start": 98,
+                "url": "https://t.co/Ibr4azV9zS"
+              }
+            ]
+          }
+        },
+        "id": "1633809558513778694",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119335280675320136",
+        "name": "缘晓晓",
+        "pinned_tweet_id": "1993926968061120572",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1633809558513778694/1678438539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1835919528875941888/nLrH0SN7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 48830,
+          "following_count": 787,
+          "like_count": 10700,
+          "listed_count": 195,
+          "media_count": 700,
+          "tweet_count": 6652
+        },
+        "url": "",
+        "username": "xuxuna333",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
