@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1353996204422492160",
+    "conversation_id": "2135317528754921875",
+    "created_at": "2026-12-22T10:18:57.000Z",
+    "display_text_range": [
+      16,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T11:18:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135319171953279248"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1679464047463522304",
+          "start": 0,
+          "username": "yuyu_0829_1003"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135319171953279248",
+    "in_reply_to_user_id": "1679464047463522304",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135317670547615920",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuyu_0829_1003 宝宝"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1353996204422492160",
+        "conversation_id": "2135317528754921875",
+        "created_at": "2026-12-22T10:18:57.000Z",
+        "display_text_range": [
+          16,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T11:18:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135319171953279248"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1679464047463522304",
+              "start": 0,
+              "username": "yuyu_0829_1003"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135319171953279248",
+        "in_reply_to_user_id": "1679464047463522304",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135317670547615920",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuyu_0829_1003 宝宝"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1679464047463522304",
+        "conversation_id": "2135317528754921875",
+        "created_at": "2026-12-22T10:12:59.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T11:12:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135317670547615920"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1353996204422492160",
+              "start": 0,
+              "username": "meow_marmalade"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135317670547615920",
+        "in_reply_to_user_id": "1353996204422492160",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135317528754921875",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@meow_marmalade 媽媽媽媽"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-01-26T09:20:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Kōbe-shi, Hyōgo, Japan",
+              "geo": {
+                "coordinates": [
+                  135.183,
+                  34.6913
+                ],
+                "type": "Point"
+              },
+              "locality": "Kōbe-shi",
+              "region": "Hyōgo"
+            }
+          ]
+        },
+        "description": "୨୧ 偶尔出点cos・Cosplayer \n୨୧ 地雷系 Jirai・轻哥特 Gothic \n୨୧ 中文 / EN\n\n谢谢你带我出来玩，给我买我喜欢的东西，给我擦眼泪，把我喂的饱饱的，情绪好好的。外面的世界好漂亮，一直陪在我身边，跟你在一起我超幸福的。你是世界上最好的人。",
+        "id": "1353996204422492160",
+        "is_identity_verified": false,
+        "location": "精神病院",
+        "most_recent_tweet_id": "2135319171953279248",
+        "name": "Mikan蜜柑🍊",
+        "pinned_tweet_id": "2051116109919842311",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1353996204422492160/1797776398",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1902571162288451587/JHcsBssS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50521,
+          "following_count": 160,
+          "like_count": 32506,
+          "listed_count": 220,
+          "media_count": 249,
+          "tweet_count": 5941
+        },
+        "url": "",
+        "username": "meow_marmalade",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-13T12:14:13.000Z",
+        "description": "🧪🧪🧪💥💥💥",
+        "id": "1679464047463522304",
+        "is_identity_verified": false,
+        "location": "地球",
+        "most_recent_tweet_id": "2135317670547615920",
+        "name": "🌟",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1679464047463522304/1730483617",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076523697712869376/Ojc6vnnN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 693,
+          "following_count": 3361,
+          "like_count": 60780,
+          "listed_count": 0,
+          "media_count": 125,
+          "tweet_count": 8677
+        },
+        "url": "",
+        "username": "yuyu_0829_1003",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

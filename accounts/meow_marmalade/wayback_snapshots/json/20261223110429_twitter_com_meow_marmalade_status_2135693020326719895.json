@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1353996204422492160",
+    "conversation_id": "2135678856002666873",
+    "created_at": "2026-12-23T11:04:29.000Z",
+    "display_text_range": [
+      13,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-23T12:04:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135693020326719895"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1439306335",
+          "start": 0,
+          "username": "Ginger_0817"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135693020326719895",
+    "in_reply_to_user_id": "1439306335",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135686320689410292",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ginger_0817 玛雅老大"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1353996204422492160",
+        "conversation_id": "2135678856002666873",
+        "created_at": "2026-12-23T11:04:29.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T12:04:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135693020326719895"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1439306335",
+              "start": 0,
+              "username": "Ginger_0817"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135693020326719895",
+        "in_reply_to_user_id": "1439306335",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135686320689410292",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ginger_0817 玛雅老大"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1439306335",
+        "conversation_id": "2135678856002666873",
+        "created_at": "2026-12-23T10:37:52.000Z",
+        "display_text_range": [
+          16,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T11:37:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135686320689410292"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1353996204422492160",
+              "start": 0,
+              "username": "meow_marmalade"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135686320689410292",
+        "in_reply_to_user_id": "1353996204422492160",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 29,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135678856002666873",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@meow_marmalade 老师我可以上手摸摸吗，我保证我不是丝袜控"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-01-26T09:20:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Kōbe-shi, Hyōgo, Japan",
+              "geo": {
+                "coordinates": [
+                  135.183,
+                  34.6913
+                ],
+                "type": "Point"
+              },
+              "locality": "Kōbe-shi",
+              "region": "Hyōgo"
+            }
+          ]
+        },
+        "description": "୨୧ 偶尔出点cos・Cosplayer \n୨୧ 地雷系 Jirai・轻哥特 Gothic \n୨୧ 中文 / EN\n\n谢谢你带我出来玩，给我买我喜欢的东西，给我擦眼泪，把我喂的饱饱的，情绪好好的。外面的世界好漂亮，一直陪在我身边，跟你在一起我超幸福的。你是世界上最好的人。",
+        "id": "1353996204422492160",
+        "is_identity_verified": false,
+        "location": "精神病院",
+        "most_recent_tweet_id": "2135693020326719895",
+        "name": "Mikan蜜柑🍊",
+        "pinned_tweet_id": "2051116109919842311",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1353996204422492160/1797776398",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1902571162288451587/JHcsBssS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50563,
+          "following_count": 163,
+          "like_count": 32578,
+          "listed_count": 222,
+          "media_count": 250,
+          "tweet_count": 5959
+        },
+        "url": "",
+        "username": "meow_marmalade",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-05-18T19:51:12.000Z",
+        "description": "努力做好每一道菜里的生姜",
+        "id": "1439306335",
+        "is_identity_verified": false,
+        "location": "Hammersmith, London",
+        "most_recent_tweet_id": "2135691346623242528",
+        "name": "伪装成土豆的生姜小姐（复活版）",
+        "pinned_tweet_id": "2132992372342747585",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1439306335/1797820696",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2134839113031528448/r98w6Pm-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3886,
+          "following_count": 1679,
+          "like_count": 14920,
+          "listed_count": 9,
+          "media_count": 389,
+          "tweet_count": 9370
+        },
+        "url": "",
+        "username": "Ginger_0817",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

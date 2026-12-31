@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1353996204422492160",
+    "conversation_id": "2110944302067253721",
+    "created_at": "2026-12-18T07:35:31.000Z",
+    "display_text_range": [
+      16,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T08:35:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133828488885113008"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1085493381478797312",
+          "start": 0,
+          "username": "Hello_Motorsss"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133828488885113008",
+    "in_reply_to_user_id": "1085493381478797312",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110944302067253721",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Hello_Motorsss 三分的琳奈小七百 等了快半年 给我等疯魔了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1353996204422492160",
+        "conversation_id": "2110944302067253721",
+        "created_at": "2026-12-18T07:35:31.000Z",
+        "display_text_range": [
+          16,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T08:35:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133828488885113008"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1085493381478797312",
+              "start": 0,
+              "username": "Hello_Motorsss"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133828488885113008",
+        "in_reply_to_user_id": "1085493381478797312",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110944302067253721",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hello_Motorsss 三分的琳奈小七百 等了快半年 给我等疯魔了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1085493381478797312",
+        "conversation_id": "2110944302067253721",
+        "created_at": "2026-10-16T04:01:55.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T05:01:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110944302067253721"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110944302067253721",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 67,
+          "impression_count": 106245,
+          "like_count": 647,
+          "quote_count": 6,
+          "reply_count": 100,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "三分妄想现在是疯了吗？均价马上拉到一千了，前两年大部分也就是均价五六百的样子，虽然贵但捏着鼻子也勉强能买。现在尾款动辄799/899，甚至有全款一千一二的。\n他一涨价连带着喵屋次元依悠窝窝次元电台都跟着涨。一二线的cos服厂的大货现在基本就没有低于500的了。比老子一整身正常衣服都贵。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-01-26T09:20:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Kōbe-shi, Hyōgo, Japan",
+              "geo": {
+                "coordinates": [
+                  135.183,
+                  34.6913
+                ],
+                "type": "Point"
+              },
+              "locality": "Kōbe-shi",
+              "region": "Hyōgo"
+            }
+          ]
+        },
+        "description": "谢谢你带我出来玩，给我买我喜欢的东西，给我擦眼泪，把我喂的饱饱的，情绪好好的。外面的世界好漂亮，一直陪在我身边，跟你在一起我超幸福的。你是世界上最好的人。",
+        "id": "1353996204422492160",
+        "is_identity_verified": false,
+        "location": "精神病院",
+        "most_recent_tweet_id": "2133828488885113008",
+        "name": "Mikan",
+        "pinned_tweet_id": "2051116109919842311",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1353996204422492160/1789574150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1902571162288451587/JHcsBssS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50254,
+          "following_count": 154,
+          "like_count": 32202,
+          "listed_count": 221,
+          "media_count": 243,
+          "tweet_count": 5896
+        },
+        "url": "",
+        "username": "meow_marmalade",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-01-16T11:06:04.000Z",
+        "description": "长侯待君至，白首不相离",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/motocola",
+                "end": 23,
+                "expanded_url": "http://ngl.link/motocola",
+                "start": 0,
+                "url": "https://t.co/gEjyarHt42"
+              }
+            ]
+          }
+        },
+        "id": "1085493381478797312",
+        "is_identity_verified": false,
+        "location": "Pluto ",
+        "most_recent_tweet_id": "2133790232470511919",
+        "name": "MotoCola",
+        "pinned_tweet_id": "2024865779594953103",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1085493381478797312/1797395182",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2133049130918531072/CV6iLFmf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7429,
+          "following_count": 976,
+          "like_count": 7747,
+          "listed_count": 29,
+          "media_count": 383,
+          "tweet_count": 3506
+        },
+        "url": "https://t.co/gEjyarHt42",
+        "username": "Hello_Motorsss",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

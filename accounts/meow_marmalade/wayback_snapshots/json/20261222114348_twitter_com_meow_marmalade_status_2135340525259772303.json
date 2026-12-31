@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1353996204422492160",
+    "conversation_id": "2135297312155169009",
+    "created_at": "2026-12-22T11:43:48.000Z",
+    "display_text_range": [
+      14,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T12:43:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135340525259772303"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1695119187591745536",
+          "start": 0,
+          "username": "Aistser83542"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135340525259772303",
+    "in_reply_to_user_id": "1695119187591745536",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135297312155169009",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Aistser83542 唉！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1353996204422492160",
+        "conversation_id": "2135297312155169009",
+        "created_at": "2026-12-22T11:43:48.000Z",
+        "display_text_range": [
+          14,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T12:43:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135340525259772303"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1695119187591745536",
+              "start": 0,
+              "username": "Aistser83542"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135340525259772303",
+        "in_reply_to_user_id": "1695119187591745536",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135297312155169009",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aistser83542 唉！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1695119187591745536",
+        "conversation_id": "2135297312155169009",
+        "created_at": "2026-12-22T08:52:05.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T09:52:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135297312155169009"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2135297312155169009",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 939,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "果然今天打开推全都是大脚"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-01-26T09:20:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Kōbe-shi, Hyōgo, Japan",
+              "geo": {
+                "coordinates": [
+                  135.183,
+                  34.6913
+                ],
+                "type": "Point"
+              },
+              "locality": "Kōbe-shi",
+              "region": "Hyōgo"
+            }
+          ]
+        },
+        "description": "୨୧ 偶尔出点cos・Cosplayer \n୨୧ 地雷系 Jirai・轻哥特 Gothic \n୨୧ 中文 / EN\n\n谢谢你带我出来玩，给我买我喜欢的东西，给我擦眼泪，把我喂的饱饱的，情绪好好的。外面的世界好漂亮，一直陪在我身边，跟你在一起我超幸福的。你是世界上最好的人。",
+        "id": "1353996204422492160",
+        "is_identity_verified": false,
+        "location": "精神病院",
+        "most_recent_tweet_id": "2135340525259772303",
+        "name": "Mikan蜜柑🍊",
+        "pinned_tweet_id": "2051116109919842311",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1353996204422492160/1797776398",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1902571162288451587/JHcsBssS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50523,
+          "following_count": 160,
+          "like_count": 32513,
+          "listed_count": 220,
+          "media_count": 249,
+          "tweet_count": 5942
+        },
+        "url": "",
+        "username": "meow_marmalade",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-25T17:01:31.000Z",
+        "description": "♂/不互fo/刷到喜欢的会自己关注/盗图替我挡灾/蓝色全肯定💙/会拍男装/互关欢迎聊天扩列呀～\n好闺蜜@xiyouing",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 51,
+                "username": "xiyouing"
+              }
+            ]
+          }
+        },
+        "id": "1695119187591745536",
+        "is_identity_verified": false,
+        "location": "Shinjuku-ku, Tokyo",
+        "most_recent_tweet_id": "2135301309033275580",
+        "name": "阿能EXIA",
+        "pinned_tweet_id": "2106761365558075740",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1695119187591745536/1780347637",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059599383130492928/tmCEoc05_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12700,
+          "following_count": 504,
+          "like_count": 4753,
+          "listed_count": 36,
+          "media_count": 69,
+          "tweet_count": 3610
+        },
+        "url": "",
+        "username": "Aistser83542",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

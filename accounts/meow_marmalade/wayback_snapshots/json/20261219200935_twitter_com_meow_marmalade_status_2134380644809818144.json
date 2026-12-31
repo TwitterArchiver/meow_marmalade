@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1353996204422492160",
+    "conversation_id": "2134371892144623732",
+    "created_at": "2026-12-19T20:09:35.000Z",
+    "display_text_range": [
+      17,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T21:09:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134380644809818144"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1013775653848547328",
+          "start": 0,
+          "username": "Musicno75519887"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134380644809818144",
+    "in_reply_to_user_id": "1013775653848547328",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134371892144623732",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Musicno75519887 萌🥺"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8066,
+        "height": 1280,
+        "media_key": "13_2134371862218186752",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2134371862218186752/img/PwumaQSXI3fvWx0_.jpg",
+        "public_metrics": {
+          "view_count": 100
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134371862218186752/vid/avc1/320x568/WvEGNF66aZ-1h1Gt.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134371862218186752/vid/avc1/480x852/ywhcaXU1v_j4xLEl.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134371862218186752/vid/avc1/720x1280/Le59uTJCWfMt9vfS.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2134371862218186752/pl/L7iIJd17qLi-Oy7N.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1353996204422492160",
+        "conversation_id": "2134371892144623732",
+        "created_at": "2026-12-19T20:09:35.000Z",
+        "display_text_range": [
+          17,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T21:09:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134380644809818144"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1013775653848547328",
+              "start": 0,
+              "username": "Musicno75519887"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134380644809818144",
+        "in_reply_to_user_id": "1013775653848547328",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134371892144623732",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Musicno75519887 萌🥺"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2134371862218186752"
+          ]
+        },
+        "author_id": "1013775653848547328",
+        "conversation_id": "2134371892144623732",
+        "created_at": "2026-12-19T19:34:48.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T20:34:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134371892144623732"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GoLhrku9TP",
+              "end": 33,
+              "expanded_url": "https://x.com/Musicno75519887/status/2134371892144623732/video/1",
+              "media_key": "13_2134371862218186752",
+              "start": 10,
+              "url": "https://t.co/GoLhrku9TP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134371892144623732",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "13_2134371862218186752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 417,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "(｡ì _ í｡) https://t.co/GoLhrku9TP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-01-26T09:20:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Kōbe-shi, Hyōgo, Japan",
+              "geo": {
+                "coordinates": [
+                  135.183,
+                  34.6913
+                ],
+                "type": "Point"
+              },
+              "locality": "Kōbe-shi",
+              "region": "Hyōgo"
+            }
+          ]
+        },
+        "description": "谢谢你带我出来玩，给我买我喜欢的东西，给我擦眼泪，把我喂的饱饱的，情绪好好的。外面的世界好漂亮，一直陪在我身边，跟你在一起我超幸福的。你是世界上最好的人。",
+        "id": "1353996204422492160",
+        "is_identity_verified": false,
+        "location": "精神病院",
+        "most_recent_tweet_id": "2134380644809818144",
+        "name": "Mikan",
+        "pinned_tweet_id": "2051116109919842311",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1353996204422492160/1789574150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1902571162288451587/JHcsBssS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50293,
+          "following_count": 156,
+          "like_count": 32330,
+          "listed_count": 219,
+          "media_count": 245,
+          "tweet_count": 5916
+        },
+        "url": "",
+        "username": "meow_marmalade",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-07-02T13:25:25.000Z",
+        "description": "cosplayer\n🎶:uki     b站:关间朔北\nArknights｜FGO🩶\n我只是来看同人图的",
+        "id": "1013775653848547328",
+        "is_identity_verified": false,
+        "location": "earth",
+        "most_recent_tweet_id": "2134376694521958735",
+        "name": "uki",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1013775653848547328/1796309206",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128563183812259840/wMxhwiqh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3169,
+          "following_count": 52,
+          "like_count": 547,
+          "listed_count": 10,
+          "media_count": 58,
+          "tweet_count": 633
+        },
+        "url": "",
+        "username": "Musicno75519887",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
